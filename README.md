@@ -47,12 +47,21 @@
 ```js
 const ahmed = {
   role: "Backend Developer",
-  focus: ["RESTful APIs", "Clean Architecture",
-          "Security & Authentication"],
-  backend: ["ASP.NET Core", "Entity Framework",
-            "Node.js"],
-  databases: ["SQL Server", "PostgreSQL",
-              "MySQL", "SQLite", "MongoDB"],
+  focus: [
+    "RESTful APIs",
+    "Clean Architecture",
+    "Security & Authentication",
+  ],
+  backend: [
+    "ASP.NET Core",
+    "Entity Framework",
+    "Node.js",
+  ],
+  databases: [
+    "SQL Server", "MySQL",
+    "PostgreSQL", "SQLite",
+    "MongoDB",
+  ],
   devops: ["Docker", "Linux"],
 };
 ```
