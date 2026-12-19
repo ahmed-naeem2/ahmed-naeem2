@@ -19,7 +19,7 @@ My work emphasizes clean code principles, clean architecture, and high-performan
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=ahmed-naeem2&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ahmed-naeem2&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
 ---
@@ -38,16 +38,16 @@ My work emphasizes clean code principles, clean architecture, and high-performan
 
 <table>
   <tr>
-    <td><a href="https://github.com/ahmed-naeem2/e-commerce-system"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ahmed-naeem2&repo=e-commerce-system&theme=tokyonight" alt="e-commerce-system" /></a></td>
-    <td><a href="https://github.com/ahmed-naeem2/AuctionApp"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ahmed-naeem2&repo=AuctionApp&theme=tokyonight" alt="AuctionApp" /></a></td>
+    <td><a href="https://github.com/ahmed-naeem2/e-commerce-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmed-naeem2&repo=e-commerce-system&theme=tokyonight" alt="e-commerce-system" /></a></td>
+    <td><a href="https://github.com/ahmed-naeem2/AuctionApp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmed-naeem2&repo=AuctionApp&theme=tokyonight" alt="AuctionApp" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/ahmed-naeem2/Student-API"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ahmed-naeem2&repo=Student-API&theme=tokyonight" alt="Student-API" /></a></td>
-    <td><a href="https://github.com/ahmed-naeem2/JWT-Practices-"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ahmed-naeem2&repo=JWT-Practices-&theme=tokyonight" alt="JWT-Practices-" /></a></td>
+    <td><a href="https://github.com/ahmed-naeem2/Student-API"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmed-naeem2&repo=Student-API&theme=tokyonight" alt="Student-API" /></a></td>
+    <td><a href="https://github.com/ahmed-naeem2/JWT-Practices-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmed-naeem2&repo=JWT-Practices-&theme=tokyonight" alt="JWT-Practices-" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/ahmed-naeem2/MVC-Practice-"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ahmed-naeem2&repo=MVC-Practice-&theme=tokyonight" alt="MVC-Practice-" /></a></td>
-    <td><a href="https://github.com/ahmed-naeem2/Bank-System-Project"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ahmed-naeem2&repo=Bank-System-Project&theme=tokyonight" alt="Bank-System-Project" /></a></td>
+    <td><a href="https://github.com/ahmed-naeem2/MVC-Practice-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmed-naeem2&repo=MVC-Practice-&theme=tokyonight" alt="MVC-Practice-" /></a></td>
+    <td><a href="https://github.com/ahmed-naeem2/Bank-System-Project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmed-naeem2&repo=Bank-System-Project&theme=tokyonight" alt="Bank-System-Project" /></a></td>
   </tr>
 </table>
 
@@ -78,4 +78,4 @@ My work emphasizes clean code principles, clean architecture, and high-performan
 
 ## 📈 Contribution Graph
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ahmed-naeem2&theme=tokyo-night)
+![Activity Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmed-naeem2&theme=tokyonight)
