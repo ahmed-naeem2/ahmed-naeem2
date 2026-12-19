@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1b4f72,100:36BCF7&height=220&section=header&text=Ahmed%20Naeem&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineer%20%26%20Backend%20Developer&descSize=20&descAlignY=58" alt="Ahmed Naeem - Computer Engineer & Backend Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1b4f72,100:36BCF7&height=220&section=header&text=Ahmed%20Naeem&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineer%20and%20Backend%20Developer&descSize=20&descAlignY=58" alt="Ahmed Naeem - Computer Engineer and Backend Developer" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&height=40&lines=Backend+Developer;RESTful+APIs+%7C+ASP.NET+Core+%7C+Node.js;Clean+Code+%26+Clean+Architecture;Docker+%7C+Linux+%7C+SQL+Server" alt="Typing animation" />
 
