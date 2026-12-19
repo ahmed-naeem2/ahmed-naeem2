@@ -20,12 +20,12 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ahmed-naeem2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=36BCF7&icon_color=36BCF7&rank_icon=github&card_width=495" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ahmed-naeem2&show_icons=true&theme=default&hide_border=true&rank_icon=github&card_width=495" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ahmed-naeem2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=36BCF7&icon_color=36BCF7&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmed-naeem2&show_icons=true&theme=default&hide_border=true&rank_icon=github" alt="GitHub stats" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ahmed-naeem2&theme=tokyonight&hide_border=true&background=0d1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=ahmed-naeem2&theme=default&hide_border=true" alt="GitHub streak" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=ahmed-naeem2&theme=default&hide_border=true" alt="GitHub streak" />
 </picture>
 
 <img src="https://komarev.com/ghpvc/?username=ahmed-naeem2&label=Profile%20views&color=36BCF7&style=flat-square" alt="Profile views" />
@@ -36,6 +36,10 @@
 
 ## 🚀 About Me
 
+<table>
+<tr>
+<td width="55%" valign="top">
+
 - 💻 Specialized in **Backend Development & RESTful APIs**
 - 🧠 Strong believer in **Clean Code & Clean Architecture**
 - ⚙️ Experienced with **ASP.NET Core, Entity Framework, SQL Server**
@@ -44,27 +48,25 @@
 - 🔐 Focused on **Security, Authentication & System Design**
 - 🎯 Goal: Build reliable, real-world, production-ready systems
 
+</td>
+<td width="45%" valign="top">
+
 ```js
 const ahmed = {
   role: "Backend Developer",
-  focus: [
-    "RESTful APIs",
-    "Clean Architecture",
-    "Security & Authentication",
-  ],
-  backend: [
-    "ASP.NET Core",
-    "Entity Framework",
-    "Node.js",
-  ],
-  databases: [
-    "SQL Server", "MySQL",
-    "PostgreSQL", "SQLite",
-    "MongoDB",
-  ],
+  focus: ["RESTful APIs", "Clean Architecture",
+          "Security & Authentication"],
+  backend: ["ASP.NET Core", "Entity Framework",
+            "Node.js"],
+  databases: ["SQL Server", "PostgreSQL",
+              "MySQL", "SQLite", "MongoDB"],
   devops: ["Docker", "Linux"],
 };
 ```
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -87,25 +89,13 @@ const ahmed = {
 
 <div align="center">
 
-<b>Programming Languages</b><br/>
-<img src="https://skillicons.dev/icons?i=cpp,cs,js,php" alt="C++, C#, JavaScript, PHP" />
-<br/><br/>
-
-<b>Backend & Runtime</b><br/>
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs" alt=".NET, Node.js" />
-<br/><br/>
-
-<b>Databases</b><br/>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres,mongodb" alt="MySQL, SQLite, PostgreSQL, MongoDB" />
-<br/><br/>
-
-<b>DevOps & Tools</b><br/>
-<img src="https://skillicons.dev/icons?i=docker,linux,postman,grafana" alt="Docker, Linux, Postman, Grafana" />
-<br/><br/>
-
-<b>Frontend</b><br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="HTML, CSS, JavaScript, Bootstrap" />
-<br/><br/>
+| | |
+|:--|:--|
+| **Programming Languages** | <img src="https://skillicons.dev/icons?i=cpp,cs,js,php" alt="C++, C#, JavaScript, PHP" /> |
+| **Backend & Runtime** | <img src="https://skillicons.dev/icons?i=dotnet,nodejs" alt=".NET, Node.js" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres,mongodb" alt="MySQL, SQLite, PostgreSQL, MongoDB" /> |
+| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,linux,postman,grafana" alt="Docker, Linux, Postman, Grafana" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="HTML, CSS, JavaScript, Bootstrap" /> |
 
 </div>
 
